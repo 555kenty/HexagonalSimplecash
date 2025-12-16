@@ -1,0 +1,58 @@
+2025-12-01 10:11:12.707 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-01 10:11:12.727 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-16 11:39:53.792 INFO  [----] -[] c.e.s.SimpleCashApplicationTests - Starting SimpleCashApplicationTests using Java 17.0.17 with PID 413957 (started by kenty in /home/kenty/Bureau/School/HexagonalSimplecash/SimpleCash)
+2025-12-16 11:39:53.794 INFO  [----] -[] c.e.s.SimpleCashApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-12-16 11:39:55.598 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-16 11:39:55.790 INFO  [----] -[] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./build/h2/simplecash user=SA
+2025-12-16 11:39:55.793 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-16 11:39:55.816 WARN  [----] -[] org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-16 11:39:57.643 WARN  [----] -[] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-16 11:39:58.161 INFO  [----] -[] c.e.s.SimpleCashApplicationTests - Started SimpleCashApplicationTests in 4.756 seconds (process running for 6.1)
+2025-12-16 11:39:59.142 INFO  [----] -[] c.e.s.c.RoutesIntegrationTest - Starting RoutesIntegrationTest using Java 17.0.17 with PID 413957 (started by kenty in /home/kenty/Bureau/School/HexagonalSimplecash/SimpleCash)
+2025-12-16 11:39:59.143 INFO  [----] -[] c.e.s.c.RoutesIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+2025-12-16 11:39:59.526 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-12-16 11:39:59.528 INFO  [----] -[] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection conn10: url=jdbc:h2:file:./build/h2/simplecash user=SA
+2025-12-16 11:39:59.529 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-12-16 11:39:59.529 WARN  [----] -[] org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-16 11:39:59.762 WARN  [----] -[] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-16 11:39:59.951 INFO  [----] -[] c.e.s.c.RoutesIntegrationTest - Started RoutesIntegrationTest in 0.828 seconds (process running for 7.89)
+2025-12-16 11:40:01.036 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-16 11:40:01.084 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-16 11:40:01.100 WARN  [----] -[] o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 90121, SQLState: 90121
+2025-12-16 11:40:01.101 ERROR [----] -[] o.h.e.jdbc.spi.SqlExceptionHelper - La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-12-16 11:40:01.104 WARN  [----] -[] o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 90121, SQLState: 90121
+2025-12-16 11:40:01.105 ERROR [----] -[] o.h.e.jdbc.spi.SqlExceptionHelper - La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-12-16 11:40:01.105 WARN  [----] -[] o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'entityManagerFactory': org.hibernate.exception.JDBCConnectionException: Unable to release JDBC Connection used for DDL execution [La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]] [n/a]
+2025-12-16 11:40:01.106 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-12-16 11:40:01.108 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2025-12-16 11:41:48.335 INFO  [----] -[] c.e.s.c.RoutesIntegrationTest - Starting RoutesIntegrationTest using Java 17.0.17 with PID 415712 (started by kenty in /home/kenty/Bureau/School/HexagonalSimplecash/SimpleCash)
+2025-12-16 11:41:48.340 INFO  [----] -[] c.e.s.c.RoutesIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+2025-12-16 11:41:50.600 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-16 11:41:50.806 INFO  [----] -[] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./build/h2/simplecash user=SA
+2025-12-16 11:41:50.810 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-16 11:41:50.852 WARN  [----] -[] org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-16 11:41:52.796 WARN  [----] -[] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-16 11:41:53.415 INFO  [----] -[] c.e.s.c.RoutesIntegrationTest - Started RoutesIntegrationTest in 5.57 seconds (process running for 7.016)
+2025-12-16 11:41:55.547 INFO  [----] -[] c.e.s.SimpleCashApplicationTests - Starting SimpleCashApplicationTests using Java 17.0.17 with PID 415712 (started by kenty in /home/kenty/Bureau/School/HexagonalSimplecash/SimpleCash)
+2025-12-16 11:41:55.548 INFO  [----] -[] c.e.s.SimpleCashApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-12-16 11:41:55.858 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-12-16 11:41:55.859 INFO  [----] -[] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection conn10: url=jdbc:h2:file:./build/h2/simplecash user=SA
+2025-12-16 11:41:55.860 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-12-16 11:41:55.861 WARN  [----] -[] org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-16 11:41:56.096 WARN  [----] -[] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-16 11:41:56.232 INFO  [----] -[] c.e.s.SimpleCashApplicationTests - Started SimpleCashApplicationTests in 0.71 seconds (process running for 9.832)
+2025-12-16 11:41:56.374 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-16 11:41:56.423 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-16 11:41:56.440 WARN  [----] -[] o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 90121, SQLState: 90121
+2025-12-16 11:41:56.441 ERROR [----] -[] o.h.e.jdbc.spi.SqlExceptionHelper - La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-12-16 11:41:56.444 WARN  [----] -[] o.h.e.jdbc.spi.SqlExceptionHelper - SQL Error: 90121, SQLState: 90121
+2025-12-16 11:41:56.445 ERROR [----] -[] o.h.e.jdbc.spi.SqlExceptionHelper - La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-12-16 11:41:56.446 WARN  [----] -[] o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'entityManagerFactory': org.hibernate.exception.JDBCConnectionException: Unable to release JDBC Connection used for DDL execution [La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]] [n/a]
+2025-12-16 11:41:56.447 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-12-16 11:41:56.448 INFO  [----] -[] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
